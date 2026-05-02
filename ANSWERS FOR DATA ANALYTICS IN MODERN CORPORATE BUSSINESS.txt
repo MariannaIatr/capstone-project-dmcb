@@ -1,0 +1,22 @@
+ANSWERS FOR DATA ANALYTICS IN MODERN CORPORATE BUSSINESS CAPSTONE PROJECT
+
+
+
+QUESTION:What’s the % diff between May 22’ and June 22’?
+ANSWER: The total revenue for May 2022 is higher than June 2022. 
+Specifically, revenue decreased from May to June, 
+with a percentage difference of approximately -3.5%, indicating a slight decline in revenue between the two months
+
+
+QUESTION: What’s the weekday with the highest average revenue?
+ANSWER: The weekday with the highest average revenue is Tuesday with 19.5 average revenue
+
+
+QUESTION:Which are the top 5 customers by revenue for June 2022 ?
+ANSWER:The top 5 customers by revenue for June 2022 are customer IDs 569, 200, 204, 80, and 178,
+ with customer 569 generating the highest revenue during this period.
+
+
+QUESTION:Which is the month with the most unique customers?
+ANSWER:The month with the highest number of unique customers is May 2022,
+ indicating peak customer engagement during this period.
